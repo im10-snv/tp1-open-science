@@ -30,3 +30,4 @@ Année universitaire : 2026
 ## Méthode
 
 Le taux de croissance est calculé sur la phase exponentielle.
+Température d'incubation : 37°C
