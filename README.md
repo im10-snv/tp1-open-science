@@ -1,5 +1,4 @@
-# tp1-open-science
-Analyse de courbes de croissance bactérienne
+# Courbes de croissance bactérienne
 
 ## Présentation du projet
 Ce projet a été réalisé dans le cadre du TP1 de Science Ouverte.
@@ -8,6 +7,7 @@ L'objectif est de créer un projet reproductible sur GitHub : données brutes, c
 ## Objectif
 Étudier la croissance bactérienne en fonction du temps,
 à partir du fichier `data/raw/croissance.csv`.
+Les données correspondent à la mesure de la DO600, mesurée chaque heure pendant 12 h.
 
 ## Contenu du projet
 - `data/raw/croissance.csv` : données brutes
